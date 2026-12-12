@@ -1,0 +1,7 @@
+:HL["/masterki-demo/_next/static/chunks/1zvej1adl57ir.css","style"]
+:HL["/masterki-demo/fonts/manrope-cyrillic-wght-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/masterki-demo/fonts/playfair-display-cyrillic-wght-normal.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/masterki-demo/fonts/playfair-display-cyrillic-wght-italic.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"about","h":96,"c":"$Q2"}]]
+0:{"b":"-JARjJt4ImD7tMQ8BUBrF","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
